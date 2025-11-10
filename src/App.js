@@ -23,8 +23,7 @@ const SmartLawyerApp = () => {
   const [messages, setMessages] = useState([
     { 
       id: 1, 
-      text: "Hello! I'm your AI Legal Assistant. I can help you with:\n• Summarizing legal cases\n• Answering legal questions\n• Analyzing documents\n• Generating legal memos\n• And much more!\n\nHow can I assist you today?", 
-      sender: 'bot',
+      text: "مرحباً! أنا المساعد القانوني الذكي. يمكنني مساعدتك في:\n• تلخيص القضايا القانونية\n• الإجابة على الأسئلة القانونية\n• تحليل المستندات\n• إنشاء المذكرات القانونية\n• والمزيد!\n\nكيف يمكنني مساعدتك اليوم؟",       sender: 'bot',
       timestamp: new Date()
     }
   ]);
@@ -48,57 +47,58 @@ const SmartLawyerApp = () => {
 
   // Existing data
   const heroSlides = [
-    {
-      image: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1200&h=600&fit=crop',
-      title: 'AI-Powered Legal Solutions',
-      subtitle: 'Advanced Legal Intelligence at Your Fingertips'
-    },
-    {
-      image: 'https://images.unsplash.com/photo-1505664194779-8beaceb93744?w=1200&h=600&fit=crop',
-      title: 'Automated Legal Analysis',
-      subtitle: '24/7 AI Assistant for Legal Professionals'
-    },
-    {
-      image: 'https://images.unsplash.com/photo-1479142506502-19b3a3b7ff33?w=1200&h=600&fit=crop',
-      title: 'Smart Case Management',
-      subtitle: 'Predict Outcomes with AI-Powered Analytics'
-    },
-    {
-      image: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1200&h=600&fit=crop',
-      title: 'Intelligent Document Processing',
-      subtitle: 'Extract Insights from Legal Documents Instantly'
-    }
-  ];
+  {
+    image: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1200&h=600&fit=crop',
+    title: 'حلول قانونية مدعومة بالذكاء الاصطناعي',
+    subtitle: 'ذكاء قانوني متقدم في متناول يدك'
+  },
+  {
+    image: 'https://images.unsplash.com/photo-1505664194779-8beaceb93744?w=1200&h=600&fit=crop',
+    title: 'تحليل قانوني آلي',
+    subtitle: 'مساعد ذكاء اصطناعي متاح على مدار الساعة للمحترفين القانونيين'
+  },
+  {
+    image: 'https://images.unsplash.com/photo-1479142506502-19b3a3b7ff33?w=1200&h=600&fit=crop',
+    title: 'إدارة ذكية للقضايا',
+    subtitle: 'توقع النتائج بتحليلات مدعومة بالذكاء الاصطناعي'
+  },
+  {
+    image: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1200&h=600&fit=crop',
+    title: 'معالجة ذكية للمستندات',
+    subtitle: 'استخرج الرؤى من المستندات القانونية فوراً'
+  }
+];
 
-  const practiceAreas = [
+
+const practiceAreas = [
     {
-      title: 'Personal Injury',
-      description: 'AI-powered case analysis with 73% success prediction accuracy.',
+      title: 'الإصابات الشخصية',
+      description: 'تحليل القضايا بالذكاء الاصطناعي مع دقة توقع بنسبة 73%',
       image: 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=400&h=300&fit=crop'
     },
     {
-      title: 'Corporate Law',
-      description: 'Automated contract analysis and smart legal compliance checking.',
+      title: 'قانون الشركات',
+      description: 'تحليل آلي للعقود وفحص ذكي للامتثال القانوني',
       image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&h=300&fit=crop'
     },
     {
-      title: 'Family Law',
-      description: 'Intelligent case classification and outcome prediction system.',
+      title: 'قانون الأسرة',
+      description: 'نظام ذكي لتصنيف القضايا وتوقع النتائج',
       image: 'https://images.unsplash.com/photo-1511895426328-dc8714191300?w=400&h=300&fit=crop'
     },
     {
-      title: 'Criminal Defense',
-      description: 'AI analysis of case precedents with smart defense suggestions.',
+      title: 'الدفاع الجنائي',
+      description: 'تحليل ذكي للسوابق القضائية مع اقتراحات دفاع ذكية',
       image: 'https://images.unsplash.com/photo-1589391886645-d51941baf7fb?w=400&h=300&fit=crop'
     },
     {
-      title: 'Real Estate Law',
-      description: 'Automated document processing and smart contract generation.',
+      title: 'قانون العقارات',
+      description: 'معالجة آلية للمستندات وإنشاء ذكي للعقود',
       image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=400&h=300&fit=crop'
     },
     {
-      title: 'Administrative Law',
-      description: 'NLP-powered legal text analysis and memo generation.',
+      title: 'القانون الإداري',
+      description: 'تحليل نصوص قانونية بمعالجة اللغة الطبيعية وإنشاء المذكرات',
       image: 'https://images.unsplash.com/photo-1436450412740-6b988f486c6b?w=400&h=300&fit=crop'
     }
   ];
@@ -107,163 +107,166 @@ const SmartLawyerApp = () => {
   const aiFeatures = [
     {
       icon: <FileText className="w-8 h-8" />,
-      title: 'Case Summarization',
-      description: 'Automatically extract key points, claims, and rulings from lengthy legal documents',
-      category: 'Core'
+      title: 'تلخيص القضايا',
+      description: 'استخراج النقاط الرئيسية والمطالبات والأحكام تلقائياً من المستندات القانونية الطويلة',
+      category: 'أساسي'
     },
     {
       icon: <Brain className="w-8 h-8" />,
-      title: 'AI Legal Responses',
-      description: 'Get intelligent suggestions for defense briefs based on similar case precedents',
-      category: 'Core'
+      title: 'ردود قانونية ذكية',
+      description: 'احصل على اقتراحات ذكية لمذكرات الدفاع بناءً على سوابق قضايا مماثلة',
+      category: 'أساسي'
     },
     {
       icon: <MessageSquare className="w-8 h-8" />,
-      title: 'Legal Q&A Engine',
-      description: 'Ask questions in natural language and get instant answers with legal references',
-      category: 'Core'
+      title: 'محرك الأسئلة والأجوبة القانونية',
+      description: 'اطرح أسئلة بلغة طبيعية واحصل على إجابات فورية مع مراجع قانونية',
+      category: 'أساسي'
     },
     {
       icon: <Search className="w-8 h-8" />,
-      title: 'Document Analysis',
-      description: 'Extract names, dates, clauses, and evidence from PDF and Word files',
-      category: 'AI-Powered'
+      title: 'تحليل المستندات',
+      description: 'استخرج الأسماء والتواريخ والبنود والأدلة من ملفات PDF وWord',
+      category: 'مدعوم بالذكاء الاصطناعي'
     },
     {
       icon: <TrendingUp className="w-8 h-8" />,
-      title: 'Outcome Prediction',
-      description: 'Predict case success probability based on historical data and precedents',
-      category: 'AI-Powered'
+      title: 'توقع النتائج',
+      description: 'توقع احتمالية نجاح القضية بناءً على البيانات التاريخية والسوابق',
+      category: 'مدعوم بالذكاء الاصطناعي'
     },
     {
       icon: <BarChart3 className="w-8 h-8" />,
-      title: 'Case Classification',
-      description: 'Automatically classify cases by type and identify judicial authority',
-      category: 'AI-Powered'
+      title: 'تصنيف القضايا',
+      description: 'تصنيف القضايا تلقائياً حسب النوع وتحديد السلطة القضائية',
+      category: 'مدعوم بالذكاء الاصطناعي'
     },
     {
       icon: <FileCheck className="w-8 h-8" />,
-      title: 'NLP Text Analysis',
-      description: 'Identify strengths, weaknesses, and contradictions in legal documents',
-      category: 'AI-Powered'
+      title: 'تحليل النصوص بمعالجة اللغة الطبيعية',
+      description: 'تحديد نقاط القوة والضعف والتناقضات في المستندات القانونية',
+      category: 'مدعوم بالذكاء الاصطناعي'
     },
     {
       icon: <Lightbulb className="w-8 h-8" />,
-      title: 'Smart Memo Generator',
-      description: 'Generate legal memo drafts automatically from case details',
-      category: 'Interactive'
+      title: 'منشئ المذكرات الذكي',
+      description: 'إنشاء مسودات المذكرات القانونية تلقائياً من تفاصيل القضية',
+      category: 'تفاعلي'
     },
     {
       icon: <GitCompare className="w-8 h-8" />,
-      title: 'Case Comparison',
-      description: 'Compare multiple cases to highlight differences in rulings and legal grounds',
-      category: 'Interactive'
+      title: 'مقارنة القضايا',
+      description: 'قارن بين عدة قضايا لإبراز الاختلافات في الأحكام والأسس القانونية',
+      category: 'تفاعلي'
     },
     {
       icon: <Database className="w-8 h-8" />,
-      title: 'Precedent Search',
-      description: 'AI-powered search engine to find relevant cases with different legal wording',
-      category: 'Interactive'
+      title: 'البحث في السوابق',
+      description: 'محرك بحث مدعوم بالذكاء الاصطناعي للعثور على قضايا ذات صلة بصياغات قانونية مختلفة',
+      category: 'تفاعلي'
     },
     {
       icon: <Activity className="w-8 h-8" />,
-      title: 'Admin Dashboard',
-      description: 'Comprehensive statistics and performance tracking for your legal practice',
-      category: 'Management'
+      title: 'لوحة تحكم الإدارة',
+      description: 'إحصاءات شاملة وتتبع الأداء لممارستك القانونية',
+      category: 'إدارة'
     },
     {
       icon: <Bell className="w-8 h-8" />,
-      title: 'Smart Notifications',
-      description: 'Automated alerts for hearing dates and memo deadlines via email/WhatsApp',
-      category: 'Management'
+      title: 'إشعارات ذكية',
+      description: 'تنبيهات آلية لمواعيد الجلسات ومواعيد تسليم المذكرات عبر البريد الإلكتروني/واتساب',
+      category: 'إدارة'
     },
     {
       icon: <Users className="w-8 h-8" />,
-      title: 'Role-Based Access',
-      description: 'Granular permissions for lawyers, consultants, interns, and managers',
-      category: 'Management'
+      title: 'صلاحيات قائمة على الأدوار',
+      description: 'أذونات دقيقة للمحامين والمستشارين والمتدربين والمديرين',
+      category: 'إدارة'
     },
     {
       icon: <Shield className="w-8 h-8" />,
-      title: 'Data Security',
-      description: 'End-to-end encryption and GDPR/NDMO compliance',
-      category: 'Security'
+      title: 'أمان البيانات',
+      description: 'تشفير شامل والامتثال للقانون العام لحماية البيانات',
+      category: 'أمان'
     },
     {
       icon: <Cloud className="w-8 h-8" />,
-      title: 'Cloud Integration',
-      description: 'Seamless sync with Google Drive, SharePoint, Dropbox, and internal NAS',
-      category: 'Integration'
+      title: 'التكامل السحابي',
+      description: 'مزامنة سلسة مع Google Drive وSharePoint وDropbox وNAS الداخلي',
+      category: 'تكامل'
     },
     {
       icon: <Mic className="w-8 h-8" />,
-      title: 'Voice Assistant',
-      description: 'Speak naturally to request case summaries and legal information',
-      category: 'Future'
+      title: 'المساعد الصوتي',
+      description: 'تحدث بشكل طبيعي لطلب ملخصات القضايا والمعلومات القانونية',
+      category: 'مستقبلي'
     }
   ];
 
-  const testimonials = [
+  
+
+const testimonials = [
     {
-      text: 'The AI case prediction feature helped us win cases with 85% accuracy. Absolutely game-changing!',
-      author: 'Sarah Mitchell',
-      role: 'Senior Partner, Mitchell & Associates'
+      text: 'ميزة توقع القضايا بالذكاء الاصطناعي ساعدتنا في الفوز بالقضايا بدقة 85%. إنه تغيير جذري للعبة!',
+      author: 'سارة ميتشل',
+      role: 'شريك أول، ميتشل وشركاه'
     },
     {
-      text: 'Document analysis saves us 15 hours per week. The NLP features are incredibly accurate.',
-      author: 'Michael Chen',
-      role: 'Corporate Lawyer'
+      text: 'تحليل المستندات يوفر لنا 15 ساعة أسبوعياً. ميزات معالجة اللغة الطبيعية دقيقة بشكل لا يصدق.',
+      author: 'مايكل تشين',
+      role: 'محامي شركات'
     },
     {
-      text: 'Smart memo generation cut our preparation time in half. Best legal tech investment ever.',
-      author: 'John Anderson',
-      role: 'Criminal Defense Attorney'
+      text: 'إنشاء المذكرات الذكي قلل وقت التحضير إلى النصف. أفضل استثمار في التكنولوجيا القانونية على الإطلاق.',
+      author: 'جون أندرسون',
+      role: 'محامي دفاع جنائي'
     }
   ];
 
   const stats = [
-    { number: '20', label: 'Years of Experience', description: 'AI-Enhanced Legal Practice' },
-    { number: '987', label: 'Trusted Clients', description: 'With Smart AI Solutions' },
-    { number: '2456', label: 'Successful Cases', description: 'AI-Predicted & Won' },
-    { number: '89%', label: 'Prediction Accuracy', description: 'ML-Powered Analytics' }
+    { number: '20', label: 'سنة من الخبرة', description: 'ممارسة قانونية معززة بالذكاء الاصطناعي' },
+    { number: '987', label: 'عميل موثوق', description: 'مع حلول ذكاء اصطناعي ذكية' },
+    { number: '2456', label: 'قضية ناجحة', description: 'متوقعة ومربوحة بالذكاء الاصطناعي' },
+    { number: '89%', label: 'دقة التوقع', description: 'تحليلات مدعومة بالتعلم الآلي' }
   ];
 
   // Sample cases for demonstration
   const sampleCases = [
     {
       id: 1,
-      title: 'Commercial Breach of Contract',
-      type: 'Commercial',
-      status: 'Open',
-      plaintiff: 'ABC Corporation',
-      defendant: 'XYZ Industries',
+      title: 'خرق عقد تجاري',
+      type: 'تجاري',
+      status: 'مفتوحة',
+      plaintiff: 'شركة ABC',
+      defendant: 'صناعات XYZ',
       successProbability: 73,
       lastUpdate: '2025-11-08',
-      summary: 'Contract dispute regarding delivery terms and payment obligations'
+      summary: 'نزاع عقد بشأن شروط التسليم والتزامات الدفع'
     },
     {
       id: 2,
-      title: 'Personal Injury - Traffic Accident',
-      type: 'Personal Injury',
-      status: 'Open',
-      plaintiff: 'Jane Smith',
-      defendant: 'Insurance Co.',
+      title: 'إصابة شخصية - حادث مروري',
+      type: 'إصابة شخصية',
+      status: 'مفتوحة',
+      plaintiff: 'جين سميث',
+      defendant: 'شركة تأمين',
       successProbability: 81,
       lastUpdate: '2025-11-07',
-      summary: 'Seeking compensation for injuries sustained in automobile accident'
+      summary: 'المطالبة بتعويض عن إصابات لحقت في حادث سيارة'
     },
     {
       id: 3,
-      title: 'Employment Discrimination',
-      type: 'Labor',
-      status: 'Closed',
-      plaintiff: 'Multiple Employees',
-      defendant: 'Tech Corp',
+      title: 'تمييز في العمل',
+      type: 'عمل',
+      status: 'مغلقة',
+      plaintiff: 'موظفون متعددون',
+      defendant: 'شركة تقنية',
       successProbability: 67,
       lastUpdate: '2025-10-15',
-      summary: 'Wrongful termination and workplace discrimination claims'
+      summary: 'مطالبات فصل تعسفي وتمييز في مكان العمل'
     }
   ];
+  
 
   // Auto-advance carousels
   useEffect(() => {
@@ -317,43 +320,43 @@ const SmartLawyerApp = () => {
   const generateAIResponse = (userInput) => {
     const input = userInput.toLowerCase();
     
-    if (input.includes('summarize') || input.includes('summary')) {
-      return `I can help you summarize legal cases. Please upload the document or provide case details, and I'll extract:\n\n• Key parties (Plaintiff, Defendant)\n• Claims and counterclaims\n• Important dates and events\n• Previous rulings\n• Current status\n\nWould you like to upload a document now?`;
+    if (input.includes('summarize') || input.includes('summary') || input.includes('تلخيص') || input.includes('ملخص')) {
+      return `يمكنني مساعدتك في تلخيص القضايا القانونية. يرجى رفع المستند أو تقديم تفاصيل القضية، وسأقوم باستخراج:\n\n• الأطراف الرئيسية (المدعي، المدعى عليه)\n• المطالبات والمطالبات المضادة\n• التواريخ والأحداث المهمة\n• الأحكام السابقة\n• الوضع الحالي\n\nهل ترغب في رفع مستند الآن؟`;
     }
     
-    if (input.includes('predict') || input.includes('probability') || input.includes('outcome')) {
-      return `Based on our AI analysis of 10,000+ similar cases, I can predict case outcomes with 89% accuracy.\n\nFor this analysis, I'll need:\n1. Case type (Commercial, Criminal, Family, etc.)\n2. Key facts and evidence\n3. Jurisdiction and court level\n4. Similar precedents\n\nThe prediction includes:\n• Success probability percentage\n• Key factors affecting outcome\n• Recommended legal strategies\n• Similar case references`;
+    if (input.includes('predict') || input.includes('probability') || input.includes('outcome') || input.includes('توقع') || input.includes('احتمال') || input.includes('نتيجة')) {
+      return `بناءً على تحليل الذكاء الاصطناعي لأكثر من 10,000 قضية مشابهة، يمكنني توقع نتائج القضايا بدقة 89%.\n\nلهذا التحليل، سأحتاج إلى:\n1. نوع القضية (تجارية، جنائية، أسرية، إلخ)\n2. الوقائع والأدلة الرئيسية\n3. الاختصاص القضائي ومستوى المحكمة\n4. السوابق المماثلة\n\nيتضمن التوقع:\n• نسبة احتمالية النجاح\n• العوامل الرئيسية المؤثرة على النتيجة\n• الاستراتيجيات القانونية الموصى بها\n• مراجع القضايا المماثلة`;
     }
     
-    if (input.includes('contract') || input.includes('breach')) {
-      return `📋 Contract Law Information:\n\n**Breach of Contract** occurs when one party fails to fulfill contractual obligations.\n\n**Types:**\n• Material Breach (fundamental)\n• Minor Breach (partial)\n• Anticipatory Breach (before due date)\n\n**Remedies:**\n1. Damages (compensatory, consequential, punitive)\n2. Specific Performance\n3. Contract Rescission\n4. Restitution\n\n**Penalty:** Varies based on:\n- Contract terms\n- Actual damages\n- Jurisdiction\n- Type of contract\n\nWould you like me to analyze a specific contract?`;
+    if (input.includes('contract') || input.includes('breach') || input.includes('عقد') || input.includes('خرق')) {
+      return `📋 معلومات قانون العقود:\n\n**خرق العقد** يحدث عندما يفشل أحد الأطراف في الوفاء بالتزامات تعاقدية.\n\n**الأنواع:**\n• خرق جوهري (أساسي)\n• خرق بسيط (جزئي)\n• خرق استباقي (قبل موعد الاستحقاق)\n\n**الحلول:**\n1. التعويضات (تعويضية، تبعية، عقابية)\n2. التنفيذ المحدد\n3. فسخ العقد\n4. التعويض\n\n**الغرامة:** تختلف بناءً على:\n- شروط العقد\n- الأضرار الفعلية\n- الاختصاص القضائي\n- نوع العقد\n\nهل ترغب في تحليل عقد معين؟`;
     }
     
-    if (input.includes('tenant') || input.includes('lease') || input.includes('rent')) {
-      return `🏠 Tenant Rights Information:\n\n**Early Termination:**\nYes, tenants may terminate lease early under these conditions:\n\n1. **Legal Grounds:**\n   • Landlord breach (repairs, habitability)\n   • Domestic violence situations\n   • Military deployment\n   • Health/safety violations\n\n2. **Contractual Terms:**\n   • Early termination clause\n   • Notice period requirements\n   • Penalty fees\n\n3. **Negotiated Exit:**\n   • Mutual agreement\n   • Finding replacement tenant\n   • Payment of remaining rent\n\n**Reference:** Civil Code Article 563-567 (Real Estate Law)\n\nWould you like me to review your specific lease agreement?`;
+    if (input.includes('tenant') || input.includes('lease') || input.includes('rent') || input.includes('مستأجر') || input.includes('إيجار') || input.includes('عقار')) {
+      return `🏠 معلومات حقوق المستأجر:\n\n**الإنهاء المبكر:**\nنعم، يمكن للمستأجرين إنهاء عقد الإيجار مبكراً في هذه الحالات:\n\n1. **الأسباب القانونية:**\n   • خرق المالك (إصلاحات، صلاحية السكن)\n   • حالات العنف المنزلي\n   • الانتشار العسكري\n   • انتهاكات الصحة/السلامة\n\n2. **الشروط التعاقدية:**\n   • بند الإنهاء المبكر\n   • متطلبات فترة الإشعار\n   • رسوم الغرامة\n\n3. **الخروج بالتفاوض:**\n   • اتفاق متبادل\n   • إيجاد مستأجر بديل\n   • دفع الإيجار المتبقي\n\n**المرجع:** القانون المدني المادة 563-567 (قانون العقارات)\n\nهل ترغب في مراجعة اتفاقية الإيجار الخاصة بك؟`;
     }
     
-    if (input.includes('document') || input.includes('analyze') || input.includes('pdf')) {
-      return `📄 Document Analysis Capabilities:\n\nI can analyze:\n• PDF files\n• Word documents (.docx)\n• Scanned documents (OCR)\n• Legal contracts\n• Court rulings\n• Legal memos\n\n**Extraction Features:**\n✓ Names and entities\n✓ Dates and deadlines\n✓ Legal clauses\n✓ Evidence references\n✓ Obligations and rights\n✓ Contradictions detection\n\n**NLP Analysis:**\n✓ Sentiment analysis\n✓ Strength/weakness identification\n✓ Ambiguity detection\n✓ Precedent matching\n\nClick "Documents" tab to upload files!`;
+    if (input.includes('document') || input.includes('analyze') || input.includes('pdf') || input.includes('مستند') || input.includes('تحليل')) {
+      return `📄 قدرات تحليل المستندات:\n\nيمكنني تحليل:\n• ملفات PDF\n• مستندات Word (.docx)\n• المستندات الممسوحة ضوئياً (OCR)\n• العقود القانونية\n• أحكام المحاكم\n• المذكرات القانونية\n\n**ميزات الاستخراج:**\n✓ الأسماء والكيانات\n✓ التواريخ والمواعيد النهائية\n✓ البنود القانونية\n✓ مراجع الأدلة\n✓ الالتزامات والحقوق\n✓ كشف التناقضات\n\n**تحليل معالجة اللغة الطبيعية:**\n✓ تحليل المشاعر\n✓ تحديد نقاط القوة/الضعف\n✓ كشف الغموض\n✓ مطابقة السوابق\n\nانقر على علامة تبويب "المستندات" لرفع الملفات!`;
     }
     
-    if (input.includes('memo') || input.includes('draft') || input.includes('generate')) {
-      return `✍️ Legal Memo Generator\n\nI can generate professional memos for:\n\n1. **Types:**\n   • Appeal memos\n   • Response to lawsuit\n   • Objection statements\n   • Legal opinions\n   • Client advisories\n\n2. **Information Needed:**\n   • Case details\n   • Parties involved\n   • Legal issues\n   • Desired outcome\n   • Jurisdiction\n\n3. **Output Format:**\n   • Standard legal format\n   • Customizable templates\n   • Citation-ready\n   • Editable Word format\n\nReady to generate a memo? Provide the case details!`;
+    if (input.includes('memo') || input.includes('draft') || input.includes('generate') || input.includes('مذكرة') || input.includes('صياغة') || input.includes('إنشاء')) {
+      return `✍️ منشئ المذكرات القانونية\n\nيمكنني إنشاء مذكرات احترافية لـ:\n\n1. **الأنواع:**\n   • مذكرات الاستئناف\n   • الرد على الدعوى\n   • بيانات الاعتراض\n   • الآراء القانونية\n   • الاستشارات للعملاء\n\n2. **المعلومات المطلوبة:**\n   • تفاصيل القضية\n   • الأطراف المعنية\n   • القضايا القانونية\n   • النتيجة المرغوبة\n   • الاختصاص القضائي\n\n3. **تنسيق المخرجات:**\n   • تنسيق قانوني قياسي\n   • قوالب قابلة للتخصيص\n   • جاهز للاستشهاد\n   • تنسيق Word قابل للتحرير\n\nهل أنت مستعد لإنشاء مذكرة؟ قدم تفاصيل القضية!`;
     }
     
-    if (input.includes('compare') || input.includes('similar case')) {
-      return `⚖️ Case Comparison Tool\n\nI can compare multiple cases to identify:\n\n**Analysis Points:**\n• Differences in rulings\n• Varying legal grounds\n• Success factors\n• Judicial reasoning\n• Precedent application\n\n**Useful For:**\n✓ Standardizing responses\n✓ Finding patterns\n✓ Strategy development\n✓ Precedent analysis\n✓ Risk assessment\n\nProvide case IDs or descriptions to start comparison!`;
+    if (input.includes('compare') || input.includes('similar case') || input.includes('مقارنة') || input.includes('قضية مماثلة')) {
+      return `⚖️ أداة مقارنة القضايا\n\nيمكنني مقارنة عدة قضايا لتحديد:\n\n**نقاط التحليل:**\n• الاختلافات في الأحكام\n• الأسس القانونية المتنوعة\n• عوامل النجاح\n• التفكير القضائي\n• تطبيق السوابق\n\n**مفيدة لـ:**\n✓ توحيد الردود\n✓ إيجاد الأنماط\n✓ تطوير الاستراتيجية\n✓ تحليل السوابق\n✓ تقييم المخاطر\n\nقدم معرفات القضايا أو الأوصاف لبدء المقارنة!`;
     }
     
-    if (input.includes('search') || input.includes('precedent') || input.includes('case law')) {
-      return `🔍 AI-Powered Precedent Search\n\nOur intelligent search engine can find relevant cases even with different legal wording.\n\n**Features:**\n• Semantic search (meaning-based)\n• Natural language queries\n• Cross-jurisdiction search\n• Similar fact patterns\n• Authority ranking\n\n**Try asking:**\n"Find cases about employment discrimination in tech companies"\n"Show precedents for contract breaches in construction"\n"Search wrongful termination cases from 2020-2025"\n\nWhat would you like to search for?`;
+    if (input.includes('search') || input.includes('precedent') || input.includes('case law') || input.includes('بحث') || input.includes('سابقة') || input.includes('قانون')) {
+      return `🔍 بحث السوابق بالذكاء الاصطناعي\n\nمحرك البحث الذكي لدينا يمكنه العثور على قضايا ذات صلة حتى مع صياغات قانونية مختلفة.\n\n**الميزات:**\n• بحث دلالي (قائم على المعنى)\n• استفسارات باللغة الطبيعية\n• بحث عبر الولايات القضائية\n• أنماط الوقائع المماثلة\n• ترتيب السلطة\n\n**جرب السؤال:**\n"ابحث عن قضايا التمييز في العمل في شركات التكنولوجيا"\n"أظهر سوابق لخروقات العقود في البناء"\n"ابحث في قضايا الفصل التعسفي من 2020-2025"\n\nماذا تريد أن تبحث عنه؟`;
     }
     
-    if (input.includes('hello') || input.includes('hi') || input.includes('help')) {
-      return `Hello! I'm your AI Legal Assistant powered by advanced NLP and machine learning.\n\n**I can help with:**\n\n📊 **Core Features:**\n• Summarize legal cases\n• Answer legal questions\n• Suggest responses for similar cases\n\n🤖 **AI Features:**\n• Analyze legal documents\n• Predict case outcomes\n• Classify cases automatically\n• NLP text analysis\n\n📝 **Interactive Tools:**\n• Generate legal memos\n• Compare multiple cases\n• Smart precedent search\n\n📈 **Management:**\n• Dashboard analytics\n• Smart notifications\n• Team collaboration\n\nWhat would you like to do today?`;
+    if (input.includes('hello') || input.includes('hi') || input.includes('help') || input.includes('مرحبا') || input.includes('مساعدة')) {
+      return `مرحباً! أنا المساعد القانوني الذكي المدعوم بمعالجة اللغة الطبيعية المتقدمة والتعلم الآلي.\n\n**يمكنني المساعدة في:**\n\n📊 **الميزات الأساسية:**\n• تلخيص القضايا القانونية\n• الإجابة على الأسئلة القانونية\n• اقتراح ردود على قضايا مماثلة\n\n🤖 **ميزات الذكاء الاصطناعي:**\n• تحليل المستندات القانونية\n• توقع نتائج القضايا\n• تصنيف القضايا تلقائياً\n• تحليل النصوص بمعالجة اللغة الطبيعية\n\n📝 **الأدوات التفاعلية:**\n• إنشاء المذكرات القانونية\n• مقارنة القضايا المتعددة\n• البحث الذكي في السوابق\n\n📈 **الإدارة:**\n• تحليلات لوحة التحكم\n• الإشعارات الذكية\n• التعاون الجماعي\n\nماذا تريد أن تفعل اليوم؟`;
     }
     
-    return `I understand you're asking about "${userInput}". I'm analyzing this with my legal AI engine...\n\nBased on my knowledge base of 50,000+ cases and legal precedents, I can provide detailed information about:\n\n• Legal principles and precedents\n• Case analysis and predictions\n• Document review and extraction\n• Legal strategy recommendations\n\nCould you provide more specific details so I can give you the most accurate legal assistance?\n\nYou can also:\n1. Upload documents for analysis\n2. View the dashboard for case insights\n3. Generate legal memos\n4. Compare similar cases`;
+    return `أفهم أنك تسأل عن "${userInput}". أقوم بتحليل هذا باستخدام محرك الذكاء الاصطناعي القانوني الخاص بي...\n\nبناءً على قاعدة معرفتي التي تضم أكثر من 50,000 قضية وسابقة قانونية، يمكنني تقديم معلومات مفصلة حول:\n\n• المبادئ والسوابق القانونية\n• تحليل القضايا والتوقعات\n• مراجعة المستندات والاستخراج\n• توصيات الاستراتيجية القانونية\n\nهل يمكنك تقديم مزيد من التفاصيل حتى أتمكن من تقديم المساعدة القانونية الأكثر دقة؟\n\nيمكنك أيضاً:\n1. رفع المستندات للتحليل\n2. عرض لوحة التحكم للحصول على رؤى القضايا\n3. إنشاء المذكرات القانونية\n4. مقارنة القضايا المماثلة`;
   };
 
   // Voice recognition handler
@@ -362,7 +365,7 @@ const SmartLawyerApp = () => {
     if (!isListening) {
       // Simulate voice recognition
       setTimeout(() => {
-        setInputMessage("What is the penalty for breach of contract?");
+        setInputMessage("ما هي غرامة خرق العقد؟");
         setIsListening(false);
       }, 2000);
     }
@@ -374,10 +377,10 @@ const SmartLawyerApp = () => {
     const newFiles = files.map((file, index) => ({
       id: uploadedFiles.length + index + 1,
       name: file.name,
-      size: (file.size / 1024).toFixed(2) + ' KB',
+      size: (file.size / 1024).toFixed(2) + ' كيلوبايت',
       type: file.type,
-      status: 'Processing',
-      uploadDate: new Date().toLocaleDateString()
+      status: 'جاري المعالجة',
+      uploadDate: new Date().toLocaleDateString('ar-SA')
     }));
     
     setUploadedFiles([...uploadedFiles, ...newFiles]);
@@ -385,13 +388,13 @@ const SmartLawyerApp = () => {
     // Simulate processing
     setTimeout(() => {
       setUploadedFiles(prev => prev.map(f => 
-        newFiles.find(nf => nf.id === f.id) ? { ...f, status: 'Analyzed' } : f
+        newFiles.find(nf => nf.id === f.id) ? { ...f, status: 'تم التحليل' } : f
       ));
       
       // Add analysis result to chat
       setMessages(prev => [...prev, {
         id: prev.length + 1,
-        text: `✅ Document Analysis Complete!\n\n**${newFiles[0].name}**\n\n**Extracted Information:**\n• Parties: ABC Corp vs. XYZ Ltd.\n• Date: November 8, 2025\n• Type: Commercial Contract\n• Key Clauses: 7 identified\n• Obligations: 12 extracted\n• Potential Issues: 2 ambiguities detected\n\n**AI Insights:**\n- Success Probability: 76%\n- Similar Cases: 34 found\n- Recommended Action: Review clause 5.3\n\nWould you like a detailed analysis report?`,
+        text: `✅ اكتمل تحليل المستند!\n\n**${newFiles[0].name}**\n\n**المعلومات المستخرجة:**\n• الأطراف: شركة ABC مقابل شركة XYZ\n• التاريخ: 8 نوفمبر 2025\n• النوع: عقد تجاري\n• البنود الرئيسية: تم تحديد 7\n• الالتزامات: تم استخراج 12\n• المشاكل المحتملة: تم كشف 2 من الغموض\n\n**رؤى الذكاء الاصطناعي:**\n- احتمالية النجاح: 76%\n- القضايا المماثلة: تم العثور على 34\n- الإجراء الموصى به: مراجعة البند 5.3\n\nهل ترغب في تقرير تحليل مفصل؟`,
         sender: 'bot',
         timestamp: new Date()
       }]);
@@ -403,7 +406,7 @@ const SmartLawyerApp = () => {
 
   const handleFormSubmit = (e) => {
     e.preventDefault();
-    alert('Thank you for contacting us! We will get back to you soon.');
+    alert('شكراً لك على التواصل معنا! سنعاود الاتصال بك قريباً.');
     setFormData({ name: '', email: '', phone: '', message: '' });
   };
 
@@ -412,21 +415,21 @@ const SmartLawyerApp = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="min-h-screen bg-gray-50" dir="rtl">
       {/* Top Bar */}
       <div className="bg-blue-900 text-white py-3">
         <div className="container mx-auto px-4 flex flex-wrap justify-between items-center text-sm">
-          <div className="flex items-center space-x-6">
+          <div className="flex items-center space-x-6 space-x-reverse">
             <a href="mailto:info@smartlawyer.com" className="flex items-center hover:text-blue-200 transition">
-              <Mail size={16} className="mr-2" />
+              <Mail size={16} className="ml-2" />
               info@smartlawyer.com
             </a>
             <a href="tel:+1234567890" className="flex items-center hover:text-blue-200 transition">
-              <Phone size={16} className="mr-2" />
-              +1 (234) 567-890
+              <Phone size={16} className="ml-2" />
+              +966 50 123 4567
             </a>
           </div>
-          <div className="flex items-center space-x-4 mt-2 sm:mt-0">
+          <div className="flex items-center space-x-4 space-x-reverse mt-2 sm:mt-0">
             <a href="#" className="hover:text-blue-200 transition"><Facebook size={18} /></a>
             <a href="#" className="hover:text-blue-200 transition"><Twitter size={18} /></a>
             <a href="#" className="hover:text-blue-200 transition"><Linkedin size={18} /></a>
@@ -435,26 +438,26 @@ const SmartLawyerApp = () => {
         </div>
       </div>
 
-      {/* Header */}
+ {/* Header */}
       <header className="bg-white shadow-md sticky top-0 z-50">
         <div className="container mx-auto px-4">
           <div className="flex justify-between items-center py-4">
             <div className="text-3xl font-bold text-blue-900 flex items-center">
-              <Scale className="mr-2" />
-              Smart Lawyer AI
+              <Scale className="ml-2" />
+              المحامي الذكي
             </div>
-            <nav className="hidden lg:flex space-x-8">
-              <a href="#home" className="text-gray-700 hover:text-blue-900 font-medium transition">Home</a>
-              <a href="#ai-features" className="text-gray-700 hover:text-blue-900 font-medium transition">AI Features</a>
-              <a href="#practice" className="text-gray-700 hover:text-blue-900 font-medium transition">Practice Areas</a>
-              <a href="#cases" className="text-gray-700 hover:text-blue-900 font-medium transition">Case Studies</a>
-              <a href="#dashboard" className="text-gray-700 hover:text-blue-900 font-medium transition">Dashboard</a>
-              <a href="#contact" className="text-gray-700 hover:text-blue-900 font-medium transition">Contact</a>
+            <nav className="hidden lg:flex space-x-8 space-x-reverse">
+              <a href="#home" className="text-gray-700 hover:text-blue-900 font-medium transition">الرئيسية</a>
+              <a href="#ai-features" className="text-gray-700 hover:text-blue-900 font-medium transition">ميزات الذكاء الاصطناعي</a>
+              <a href="#practice" className="text-gray-700 hover:text-blue-900 font-medium transition">مجالات الممارسة</a>
+              <a href="#cases" className="text-gray-700 hover:text-blue-900 font-medium transition">دراسات الحالة</a>
+              <a href="#dashboard" className="text-gray-700 hover:text-blue-900 font-medium transition">لوحة التحكم</a>
+              <a href="#contact" className="text-gray-700 hover:text-blue-900 font-medium transition">اتصل بنا</a>
             </nav>
             <div className="hidden lg:block">
               <input
                 type="search"
-                placeholder="Search legal topics..."
+                placeholder="ابحث في المواضيع القانونية..."
                 className="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
               />
             </div>
@@ -468,12 +471,12 @@ const SmartLawyerApp = () => {
           {mobileMenuOpen && (
             <nav className="lg:hidden py-4 border-t">
               <div className="flex flex-col space-y-3">
-                <a href="#home" className="text-gray-700 hover:text-blue-900 font-medium">Home</a>
-                <a href="#ai-features" className="text-gray-700 hover:text-blue-900 font-medium">AI Features</a>
-                <a href="#practice" className="text-gray-700 hover:text-blue-900 font-medium">Practice Areas</a>
-                <a href="#cases" className="text-gray-700 hover:text-blue-900 font-medium">Case Studies</a>
-                <a href="#dashboard" className="text-gray-700 hover:text-blue-900 font-medium">Dashboard</a>
-                <a href="#contact" className="text-gray-700 hover:text-blue-900 font-medium">Contact</a>
+                <a href="#home" className="text-gray-700 hover:text-blue-900 font-medium">الرئيسية</a>
+                <a href="#ai-features" className="text-gray-700 hover:text-blue-900 font-medium">ميزات الذكاء الاصطناعي</a>
+                <a href="#practice" className="text-gray-700 hover:text-blue-900 font-medium">مجالات الممارسة</a>
+                <a href="#cases" className="text-gray-700 hover:text-blue-900 font-medium">دراسات الحالة</a>
+                <a href="#dashboard" className="text-gray-700 hover:text-blue-900 font-medium">لوحة التحكم</a>
+                <a href="#contact" className="text-gray-700 hover:text-blue-900 font-medium">اتصل بنا</a>
               </div>
             </nav>
           )}
@@ -493,7 +496,7 @@ const SmartLawyerApp = () => {
             <div className="absolute inset-0 bg-gradient-to-r from-blue-900/90 to-blue-700/70 flex items-center justify-center">
               <div className="text-center text-white px-4 max-w-4xl">
                 <div className="flex items-center justify-center mb-4">
-                  <Brain className="w-16 h-16 mr-4" />
+                  <Brain className="w-16 h-16 ml-4" />
                 </div>
                 <h1 className="text-4xl md:text-6xl font-bold mb-4">{slide.title}</h1>
                 <p className="text-xl md:text-2xl mb-6">{slide.subtitle}</p>
@@ -501,20 +504,20 @@ const SmartLawyerApp = () => {
                   onClick={() => setChatOpen(true)}
                   className="bg-white text-blue-900 px-8 py-3 rounded-lg font-semibold hover:bg-blue-50 transition inline-flex items-center"
                 >
-                  <MessageSquare className="mr-2" />
-                  Try AI Assistant Now
+                  <MessageSquare className="ml-2" />
+                  جرب المساعد الذكي الآن
                 </button>
               </div>
             </div>
           </div>
         ))}
-        <button onClick={prevSlide} className="absolute left-4 top-1/2 -translate-y-1/2 bg-white bg-opacity-50 hover:bg-opacity-75 p-2 rounded-full transition">
-          <ChevronLeft size={32} className="text-blue-900" />
-        </button>
-        <button onClick={nextSlide} className="absolute right-4 top-1/2 -translate-y-1/2 bg-white bg-opacity-50 hover:bg-opacity-75 p-2 rounded-full transition">
+        <button onClick={prevSlide} className="absolute right-4 top-1/2 -translate-y-1/2 bg-white bg-opacity-50 hover:bg-opacity-75 p-2 rounded-full transition">
           <ChevronRight size={32} className="text-blue-900" />
         </button>
-        <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex space-x-2">
+        <button onClick={nextSlide} className="absolute left-4 top-1/2 -translate-y-1/2 bg-white bg-opacity-50 hover:bg-opacity-75 p-2 rounded-full transition">
+          <ChevronLeft size={32} className="text-blue-900" />
+        </button>
+        <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex space-x-2 space-x-reverse">
           {heroSlides.map((_, index) => (
             <button
               key={index}
@@ -532,9 +535,9 @@ const SmartLawyerApp = () => {
             <div className="flex items-center justify-center mb-4">
               <Brain className="w-12 h-12 text-blue-900" />
             </div>
-            <h2 className="text-4xl font-bold text-blue-900 mb-4">25+ AI-Powered Legal Features</h2>
+            <h2 className="text-4xl font-bold text-blue-900 mb-4">أكثر من 25 ميزة قانونية مدعومة بالذكاء الاصطناعي</h2>
             <p className="text-gray-600 max-w-3xl mx-auto text-lg">
-              Advanced artificial intelligence and machine learning capabilities designed specifically for legal professionals
+              قدرات الذكاء الاصطناعي والتعلم الآلي المتقدمة المصممة خصيصاً للمحترفين القانونيين
             </p>
           </div>
 
@@ -556,18 +559,18 @@ const SmartLawyerApp = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
             <div className="bg-gradient-to-br from-blue-600 to-blue-800 p-8 rounded-2xl text-white">
               <TrendingUp className="w-12 h-12 mb-4" />
-              <h3 className="text-2xl font-bold mb-3">89% Accuracy</h3>
-              <p className="text-blue-100">AI-powered case outcome predictions based on 10,000+ analyzed precedents</p>
+              <h3 className="text-2xl font-bold mb-3">دقة 89%</h3>
+              <p className="text-blue-100">توقعات نتائج القضايا بالذكاء الاصطناعي بناءً على تحليل أكثر من 10,000 سابقة</p>
             </div>
             <div className="bg-gradient-to-br from-purple-600 to-purple-800 p-8 rounded-2xl text-white">
               <Zap className="w-12 h-12 mb-4" />
-              <h3 className="text-2xl font-bold mb-3">15 Hours Saved</h3>
-              <p className="text-purple-100">Average weekly time savings with automated document analysis and memo generation</p>
+              <h3 className="text-2xl font-bold mb-3">توفير 15 ساعة</h3>
+              <p className="text-purple-100">متوسط توفير الوقت الأسبوعي مع التحليل الآلي للمستندات وإنشاء المذكرات</p>
             </div>
             <div className="bg-gradient-to-br from-green-600 to-green-800 p-8 rounded-2xl text-white">
               <Shield className="w-12 h-12 mb-4" />
-              <h3 className="text-2xl font-bold mb-3">100% Secure</h3>
-              <p className="text-green-100">End-to-end encryption with GDPR compliance and role-based access control</p>
+              <h3 className="text-2xl font-bold mb-3">أمان 100%</h3>
+              <p className="text-green-100">تشفير شامل مع الامتثال للقانون العام لحماية البيانات والتحكم في الوصول القائم على الأدوار</p>
             </div>
           </div>
         </div>
@@ -577,9 +580,9 @@ const SmartLawyerApp = () => {
       <section id="dashboard" className="py-16 bg-white">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold text-blue-900 mb-4">Intelligent Legal Dashboard</h2>
+            <h2 className="text-4xl font-bold text-blue-900 mb-4">لوحة تحكم قانونية ذكية</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              Real-time analytics and insights for your legal practice
+              تحليلات ورؤى في الوقت الفعلي لممارستك القانونية
             </p>
           </div>
 
@@ -590,8 +593,8 @@ const SmartLawyerApp = () => {
                 <Activity className="w-8 h-8 opacity-50" />
               </div>
               <div className="text-3xl font-bold mb-2">{dashboardStats.openCases}</div>
-              <div className="text-blue-100">Open Cases</div>
-              <div className="mt-4 text-sm text-blue-100">↑ 12% from last month</div>
+              <div className="text-blue-100">قضايا مفتوحة</div>
+              <div className="mt-4 text-sm text-blue-100">↑ 12% من الشهر الماضي</div>
             </div>
 
             <div className="bg-gradient-to-br from-green-500 to-green-600 p-6 rounded-xl text-white shadow-lg">
@@ -600,8 +603,8 @@ const SmartLawyerApp = () => {
                 <TrendingUp className="w-8 h-8 opacity-50" />
               </div>
               <div className="text-3xl font-bold mb-2">{dashboardStats.closedCases}</div>
-              <div className="text-green-100">Closed Cases</div>
-              <div className="mt-4 text-sm text-green-100">↑ 8% success rate</div>
+              <div className="text-green-100">قضايا مغلقة</div>
+              <div className="mt-4 text-sm text-green-100">↑ معدل نجاح 8%</div>
             </div>
 
             <div className="bg-gradient-to-br from-purple-500 to-purple-600 p-6 rounded-xl text-white shadow-lg">
@@ -610,8 +613,8 @@ const SmartLawyerApp = () => {
                 <BarChart3 className="w-8 h-8 opacity-50" />
               </div>
               <div className="text-3xl font-bold mb-2">{dashboardStats.summarizedCases}</div>
-              <div className="text-purple-100">AI Summaries</div>
-              <div className="mt-4 text-sm text-purple-100">This month</div>
+              <div className="text-purple-100">ملخصات ذكية</div>
+              <div className="mt-4 text-sm text-purple-100">هذا الشهر</div>
             </div>
 
             <div className="bg-gradient-to-br from-orange-500 to-orange-600 p-6 rounded-xl text-white shadow-lg">
@@ -620,8 +623,8 @@ const SmartLawyerApp = () => {
                 <TrendingUp className="w-8 h-8 opacity-50" />
               </div>
               <div className="text-3xl font-bold mb-2">{dashboardStats.successRate}%</div>
-              <div className="text-orange-100">Success Rate</div>
-              <div className="mt-4 text-sm text-orange-100">AI predictions</div>
+              <div className="text-orange-100">معدل النجاح</div>
+              <div className="mt-4 text-sm text-orange-100">توقعات الذكاء الاصطناعي</div>
             </div>
           </div>
 
@@ -629,24 +632,24 @@ const SmartLawyerApp = () => {
           <div className="bg-white rounded-xl shadow-lg overflow-hidden">
             <div className="bg-blue-900 text-white px-6 py-4 flex items-center justify-between">
               <h3 className="text-xl font-bold flex items-center">
-                <Database className="mr-2" />
-                Recent Cases - AI Analysis
+                <Database className="ml-2" />
+                القضايا الأخيرة - تحليل الذكاء الاصطناعي
               </h3>
               <button className="bg-blue-700 px-4 py-2 rounded-lg hover:bg-blue-600 transition flex items-center text-sm">
-                <Upload className="w-4 h-4 mr-2" />
-                Upload New Case
+                <Upload className="w-4 h-4 ml-2" />
+                رفع قضية جديدة
               </button>
             </div>
             <div className="overflow-x-auto">
               <table className="w-full">
                 <thead className="bg-gray-50">
                   <tr>
-                    <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Case</th>
-                    <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Type</th>
-                    <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Status</th>
-                    <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">AI Prediction</th>
-                    <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Last Update</th>
-                    <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Actions</th>
+                    <th className="px-6 py-3 text-right text-xs font-medium text-gray-500 uppercase">القضية</th>
+                    <th className="px-6 py-3 text-right text-xs font-medium text-gray-500 uppercase">النوع</th>
+                    <th className="px-6 py-3 text-right text-xs font-medium text-gray-500 uppercase">الحالة</th>
+                    <th className="px-6 py-3 text-right text-xs font-medium text-gray-500 uppercase">توقع الذكاء الاصطناعي</th>
+                    <th className="px-6 py-3 text-right text-xs font-medium text-gray-500 uppercase">آخر تحديث</th>
+                    <th className="px-6 py-3 text-right text-xs font-medium text-gray-500 uppercase">إجراءات</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-gray-200">
@@ -654,7 +657,7 @@ const SmartLawyerApp = () => {
                     <tr key={case_.id} className="hover:bg-gray-50 transition">
                       <td className="px-6 py-4">
                         <div className="font-medium text-gray-900">{case_.title}</div>
-                        <div className="text-sm text-gray-500">{case_.plaintiff} vs {case_.defendant}</div>
+                        <div className="text-sm text-gray-500">{case_.plaintiff} مقابل {case_.defendant}</div>
                       </td>
                       <td className="px-6 py-4">
                         <span className="px-2 py-1 text-xs font-semibold rounded-full bg-blue-100 text-blue-800">
@@ -663,14 +666,14 @@ const SmartLawyerApp = () => {
                       </td>
                       <td className="px-6 py-4">
                         <span className={`px-2 py-1 text-xs font-semibold rounded-full ${
-                          case_.status === 'Open' ? 'bg-green-100 text-green-800' : 'bg-gray-100 text-gray-800'
+                          case_.status === 'مفتوحة' ? 'bg-green-100 text-green-800' : 'bg-gray-100 text-gray-800'
                         }`}>
                           {case_.status}
                         </span>
                       </td>
                       <td className="px-6 py-4">
                         <div className="flex items-center">
-                          <div className="w-full bg-gray-200 rounded-full h-2 mr-2">
+                          <div className="w-full bg-gray-200 rounded-full h-2 ml-2">
                             <div 
                               className={`h-2 rounded-full ${
                                 case_.successProbability > 75 ? 'bg-green-500' : 
@@ -688,7 +691,7 @@ const SmartLawyerApp = () => {
                           onClick={() => setSelectedCase(case_)}
                           className="text-blue-600 hover:text-blue-800 font-medium text-sm"
                         >
-                          View Details
+                          عرض التفاصيل
                         </button>
                       </td>
                     </tr>
@@ -699,14 +702,13 @@ const SmartLawyerApp = () => {
           </div>
         </div>
       </section>
-
-      {/* Practice Areas */}
+{/* Practice Areas */}
       <section id="practice" className="py-16 bg-gray-50">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold text-blue-900 mb-4">AI-Enhanced Practice Areas</h2>
+            <h2 className="text-4xl font-bold text-blue-900 mb-4">مجالات ممارسة معززة بالذكاء الاصطناعي</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              Every practice area enhanced with artificial intelligence and machine learning
+              كل مجال ممارسة معزز بالذكاء الاصطناعي والتعلم الآلي
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -714,17 +716,17 @@ const SmartLawyerApp = () => {
               <div key={index} className="bg-white border border-gray-200 rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition group">
                 <div className="relative">
                   <img src={area.image} alt={area.title} className="w-full h-48 object-cover group-hover:scale-105 transition duration-300" />
-                  <div className="absolute top-4 right-4 bg-blue-900 text-white px-3 py-1 rounded-full text-xs font-semibold flex items-center">
-                    <Brain className="w-3 h-3 mr-1" />
-                    AI-Powered
+                  <div className="absolute top-4 left-4 bg-blue-900 text-white px-3 py-1 rounded-full text-xs font-semibold flex items-center">
+                    <Brain className="w-3 h-3 ml-1" />
+                    مدعوم بالذكاء الاصطناعي
                   </div>
                 </div>
                 <div className="p-6">
                   <h3 className="text-xl font-bold text-blue-900 mb-3">{area.title}</h3>
                   <p className="text-gray-600 mb-4">{area.description}</p>
                   <button className="bg-blue-900 text-white px-6 py-2 rounded-lg hover:bg-blue-800 transition inline-flex items-center">
-                    Learn More
-                    <ChevronRight className="w-4 h-4 ml-1" />
+                    اعرف المزيد
+                    <ChevronLeft className="w-4 h-4 mr-1" />
                   </button>
                 </div>
               </div>
@@ -737,9 +739,9 @@ const SmartLawyerApp = () => {
       <section id="cases" className="py-16 bg-white">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold text-blue-900 mb-4">AI-Predicted Success Stories</h2>
+            <h2 className="text-4xl font-bold text-blue-900 mb-4">قصص نجاح متوقعة بالذكاء الاصطناعي</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              Real cases where our AI predictions led to successful outcomes
+              قضايا حقيقية حيث أدت توقعات الذكاء الاصطناعي لدينا إلى نتائج ناجحة
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -749,20 +751,20 @@ const SmartLawyerApp = () => {
                   1
                 </div>
                 <div className="bg-green-100 text-green-800 px-3 py-1 rounded-full text-xs font-semibold">
-                  89% Predicted
+                  توقع 89%
                 </div>
               </div>
-              <h3 className="text-xl font-bold text-blue-900 mb-3">$5.2M Settlement Victory</h3>
+              <h3 className="text-xl font-bold text-blue-900 mb-3">انتصار تسوية بقيمة 5.2 مليون دولار</h3>
               <p className="text-gray-600 mb-4">
-                AI analysis identified key precedents and predicted 89% success rate. Case settled for $5.2 million, exceeding predictions.
+                حدد تحليل الذكاء الاصطناعي السوابق الرئيسية وتوقع معدل نجاح 89%. تمت تسوية القضية بمبلغ 5.2 مليون دولار، متجاوزة التوقعات.
               </p>
               <div className="flex items-center text-sm text-gray-500 mb-2">
-                <Scale className="w-4 h-4 mr-2" />
-                Personal Injury
+                <Scale className="w-4 h-4 ml-2" />
+                إصابة شخصية
               </div>
               <a href="#" className="text-blue-900 font-semibold hover:text-blue-700 inline-flex items-center">
-                Read Full Analysis
-                <ChevronRight className="w-4 h-4 ml-1" />
+                اقرأ التحليل الكامل
+                <ChevronLeft className="w-4 h-4 mr-1" />
               </a>
             </div>
 
@@ -772,20 +774,20 @@ const SmartLawyerApp = () => {
                   2
                 </div>
                 <div className="bg-green-100 text-green-800 px-3 py-1 rounded-full text-xs font-semibold">
-                  76% Predicted
+                  توقع 76%
                 </div>
               </div>
-              <h3 className="text-xl font-bold text-purple-900 mb-3">Corporate Merger Success</h3>
+              <h3 className="text-xl font-bold text-purple-900 mb-3">نجاح اندماج الشركات</h3>
               <p className="text-gray-600 mb-4">
-                NLP analysis detected potential issues in merger documents. AI recommendations prevented $2M in legal complications.
+                كشف تحليل معالجة اللغة الطبيعية عن مشاكل محتملة في مستندات الاندماج. منعت توصيات الذكاء الاصطناعي 2 مليون دولار من التعقيدات القانونية.
               </p>
               <div className="flex items-center text-sm text-gray-500 mb-2">
-                <FileCheck className="w-4 h-4 mr-2" />
-                Corporate Law
+                <FileCheck className="w-4 h-4 ml-2" />
+                قانون الشركات
               </div>
               <a href="#" className="text-purple-900 font-semibold hover:text-purple-700 inline-flex items-center">
-                Read Full Analysis
-                <ChevronRight className="w-4 h-4 ml-1" />
+                اقرأ التحليل الكامل
+                <ChevronLeft className="w-4 h-4 mr-1" />
               </a>
             </div>
 
@@ -795,20 +797,20 @@ const SmartLawyerApp = () => {
                   3
                 </div>
                 <div className="bg-green-100 text-green-800 px-3 py-1 rounded-full text-xs font-semibold">
-                  82% Predicted
+                  توقع 82%
                 </div>
               </div>
-              <h3 className="text-xl font-bold text-green-900 mb-3">Criminal Defense Acquittal</h3>
+              <h3 className="text-xl font-bold text-green-900 mb-3">براءة في الدفاع الجنائي</h3>
               <p className="text-gray-600 mb-4">
-                AI precedent search found 47 similar cases. Strategic recommendations based on pattern analysis led to full acquittal.
+                وجد البحث الذكي في السوابق 47 قضية مماثلة. أدت التوصيات الاستراتيجية بناءً على تحليل الأنماط إلى البراءة الكاملة.
               </p>
               <div className="flex items-center text-sm text-gray-500 mb-2">
-                <Shield className="w-4 h-4 mr-2" />
-                Criminal Defense
+                <Shield className="w-4 h-4 ml-2" />
+                الدفاع الجنائي
               </div>
               <a href="#" className="text-green-900 font-semibold hover:text-green-700 inline-flex items-center">
-                Read Full Analysis
-                <ChevronRight className="w-4 h-4 ml-1" />
+                اقرأ التحليل الكامل
+                <ChevronLeft className="w-4 h-4 mr-1" />
               </a>
             </div>
           </div>
@@ -819,9 +821,9 @@ const SmartLawyerApp = () => {
       <section className="py-16 bg-gradient-to-br from-blue-900 to-blue-700 text-white">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold mb-4">What Legal Professionals Say</h2>
+            <h2 className="text-4xl font-bold mb-4">ماذا يقول المحترفون القانونيون</h2>
             <p className="text-blue-200 max-w-2xl mx-auto">
-              Real feedback from lawyers using our AI-powered platform
+              تعليقات حقيقية من المحامين الذين يستخدمون منصتنا المدعومة بالذكاء الاصطناعي
             </p>
           </div>
           <div className="max-w-4xl mx-auto relative">
@@ -840,7 +842,7 @@ const SmartLawyerApp = () => {
                 </div>
               </div>
             ))}
-            <div className="flex justify-center mt-6 space-x-2">
+            <div className="flex justify-center mt-6 space-x-2 space-x-reverse">
               {testimonials.map((_, index) => (
                 <button
                   key={index}
@@ -869,22 +871,22 @@ const SmartLawyerApp = () => {
           </div>
         </div>
       </section>
-
-      {/* Contact Section */}
+     
+  {/* Contact Section */}
       <section id="contact" className="py-16 bg-gradient-to-br from-blue-900 to-blue-700 text-white">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold mb-4">Get Started with AI Legal Assistant</h2>
+            <h2 className="text-4xl font-bold mb-4">ابدأ مع المساعد القانوني الذكي</h2>
             <p className="text-blue-100 max-w-2xl mx-auto">
-              Ready to revolutionize your legal practice with artificial intelligence?
+              هل أنت مستعد لإحداث ثورة في ممارستك القانونية بالذكاء الاصطناعي؟
             </p>
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
             <div className="bg-white text-gray-800 p-8 rounded-lg shadow-xl">
-              <h3 className="text-2xl font-bold text-blue-900 mb-6">Request a Demo</h3>
+              <h3 className="text-2xl font-bold text-blue-900 mb-6">اطلب عرضاً توضيحياً</h3>
               <form onSubmit={handleFormSubmit} className="space-y-4">
                 <div>
-                  <label className="block text-sm font-semibold mb-2">Full Name</label>
+                  <label className="block text-sm font-semibold mb-2">الاسم الكامل</label>
                   <input
                     type="text"
                     name="name"
@@ -892,11 +894,11 @@ const SmartLawyerApp = () => {
                     onChange={handleFormChange}
                     required
                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
-                    placeholder="John Doe"
+                    placeholder="أحمد محمد"
                   />
                 </div>
                 <div>
-                  <label className="block text-sm font-semibold mb-2">Email Address</label>
+                  <label className="block text-sm font-semibold mb-2">البريد الإلكتروني</label>
                   <input
                     type="email"
                     name="email"
@@ -904,11 +906,11 @@ const SmartLawyerApp = () => {
                     onChange={handleFormChange}
                     required
                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
-                    placeholder="john@lawfirm.com"
+                    placeholder="ahmad@lawfirm.com"
                   />
                 </div>
                 <div>
-                  <label className="block text-sm font-semibold mb-2">Phone Number</label>
+                  <label className="block text-sm font-semibold mb-2">رقم الهاتف</label>
                   <input
                     type="tel"
                     name="phone"
@@ -916,11 +918,11 @@ const SmartLawyerApp = () => {
                     onChange={handleFormChange}
                     required
                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
-                    placeholder="+1 (234) 567-890"
+                    placeholder="+966 50 123 4567"
                   />
                 </div>
                 <div>
-                  <label className="block text-sm font-semibold mb-2">Your Message</label>
+                  <label className="block text-sm font-semibold mb-2">رسالتك</label>
                   <textarea
                     name="message"
                     value={formData.message}
@@ -928,62 +930,62 @@ const SmartLawyerApp = () => {
                     required
                     rows="4"
                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
-                    placeholder="Tell us about your legal practice and AI needs..."
+                    placeholder="أخبرنا عن ممارستك القانونية واحتياجاتك من الذكاء الاصطناعي..."
                   ></textarea>
                 </div>
                 <button
                   type="submit"
                   className="w-full bg-blue-900 text-white py-3 rounded-lg hover:bg-blue-800 transition font-semibold text-lg"
                 >
-                  Request Demo
+                  اطلب عرضاً توضيحياً
                 </button>
               </form>
             </div>
             <div className="space-y-8">
               <div>
-                <h3 className="text-2xl font-bold mb-6">Contact Information</h3>
+                <h3 className="text-2xl font-bold mb-6">معلومات الاتصال</h3>
                 <div className="space-y-4">
-                  <div className="flex items-start space-x-4">
+                  <div className="flex items-start space-x-4 space-x-reverse">
                     <MapPin size={24} className="mt-1 flex-shrink-0" />
                     <div>
-                      <h4 className="font-semibold mb-1">Office Address</h4>
-                      <p className="text-blue-100">123 Legal Street, Suite 100<br />New York, NY 10001</p>
+                      <h4 className="font-semibold mb-1">عنوان المكتب</h4>
+                      <p className="text-blue-100">شارع القانون 123، جناح 100<br />الرياض، المملكة العربية السعودية</p>
                     </div>
                   </div>
-                  <div className="flex items-start space-x-4">
+                  <div className="flex items-start space-x-4 space-x-reverse">
                     <Phone size={24} className="mt-1 flex-shrink-0" />
                     <div>
-                      <h4 className="font-semibold mb-1">Phone</h4>
-                      <p className="text-blue-100">+1 (234) 567-890</p>
+                      <h4 className="font-semibold mb-1">الهاتف</h4>
+                      <p className="text-blue-100">+966 50 123 4567</p>
                     </div>
                   </div>
-                  <div className="flex items-start space-x-4">
+                  <div className="flex items-start space-x-4 space-x-reverse">
                     <Mail size={24} className="mt-1 flex-shrink-0" />
                     <div>
-                      <h4 className="font-semibold mb-1">Email</h4>
+                      <h4 className="font-semibold mb-1">البريد الإلكتروني</h4>
                       <p className="text-blue-100">info@smartlawyer.com</p>
                     </div>
                   </div>
-                  <div className="flex items-start space-x-4">
+                  <div className="flex items-start space-x-4 space-x-reverse">
                     <Clock size={24} className="mt-1 flex-shrink-0" />
                     <div>
-                      <h4 className="font-semibold mb-1">AI Assistant Available</h4>
-                      <p className="text-blue-100">24/7 - Always Online</p>
+                      <h4 className="font-semibold mb-1">المساعد الذكي متاح</h4>
+                      <p className="text-blue-100">24/7 - دائماً متصل</p>
                     </div>
                   </div>
                 </div>
               </div>
               <div className="bg-white bg-opacity-10 backdrop-blur-sm p-6 rounded-lg">
-                <h4 className="font-bold text-xl mb-3">Try AI Assistant Now</h4>
+                <h4 className="font-bold text-xl mb-3">جرب المساعد الذكي الآن</h4>
                 <p className="text-blue-100 mb-4">
-                  Experience the power of AI legal intelligence. Start a conversation with our smart assistant.
+                  اختبر قوة الذكاء القانوني الاصطناعي. ابدأ محادثة مع مساعدنا الذكي.
                 </p>
                 <button
                   onClick={() => setChatOpen(true)}
                   className="bg-white text-blue-900 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 transition inline-flex items-center"
                 >
-                  <MessageSquare className="mr-2" />
-                  Launch AI Chat
+                  <MessageSquare className="ml-2" />
+                  افتح الدردشة الذكية
                 </button>
               </div>
             </div>
@@ -997,13 +999,13 @@ const SmartLawyerApp = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
             <div>
               <h3 className="text-white text-2xl font-bold mb-4 flex items-center">
-                <Brain className="mr-2" />
-                Smart Lawyer AI
+                <Brain className="ml-2" />
+                المحامي الذكي
               </h3>
               <p className="text-gray-400 mb-4">
-                Revolutionary AI-powered legal intelligence platform with 25+ advanced features for modern law firms.
+                منصة ذكاء قانوني ثورية مدعومة بالذكاء الاصطناعي مع أكثر من 25 ميزة متقدمة لشركات المحاماة الحديثة.
               </p>
-              <div className="flex space-x-4">
+              <div className="flex space-x-4 space-x-reverse">
                 <a href="#" className="hover:text-white transition"><Facebook size={20} /></a>
                 <a href="#" className="hover:text-white transition"><Twitter size={20} /></a>
                 <a href="#" className="hover:text-white transition"><Linkedin size={20} /></a>
@@ -1011,40 +1013,40 @@ const SmartLawyerApp = () => {
               </div>
             </div>
             <div>
-              <h4 className="text-white font-semibold mb-4">AI Features</h4>
+              <h4 className="text-white font-semibold mb-4">ميزات الذكاء الاصطناعي</h4>
               <ul className="space-y-2">
-                <li><a href="#" className="hover:text-white transition">Case Summarization</a></li>
-                <li><a href="#" className="hover:text-white transition">Outcome Prediction</a></li>
-                <li><a href="#" className="hover:text-white transition">Document Analysis</a></li>
-                <li><a href="#" className="hover:text-white transition">Legal Q&A Engine</a></li>
+                <li><a href="#" className="hover:text-white transition">تلخيص القضايا</a></li>
+                <li><a href="#" className="hover:text-white transition">توقع النتائج</a></li>
+                <li><a href="#" className="hover:text-white transition">تحليل المستندات</a></li>
+                <li><a href="#" className="hover:text-white transition">محرك الأسئلة القانونية</a></li>
               </ul>
             </div>
             <div>
-              <h4 className="text-white font-semibold mb-4">Practice Areas</h4>
+              <h4 className="text-white font-semibold mb-4">مجالات الممارسة</h4>
               <ul className="space-y-2">
-                <li><a href="#" className="hover:text-white transition">Personal Injury</a></li>
-                <li><a href="#" className="hover:text-white transition">Corporate Law</a></li>
-                <li><a href="#" className="hover:text-white transition">Family Law</a></li>
-                <li><a href="#" className="hover:text-white transition">Criminal Defense</a></li>
+                <li><a href="#" className="hover:text-white transition">الإصابات الشخصية</a></li>
+                <li><a href="#" className="hover:text-white transition">قانون الشركات</a></li>
+                <li><a href="#" className="hover:text-white transition">قانون الأسرة</a></li>
+                <li><a href="#" className="hover:text-white transition">الدفاع الجنائي</a></li>
               </ul>
             </div>
             <div>
-              <h4 className="text-white font-semibold mb-4">Stay Updated</h4>
-              <p className="text-gray-400 mb-4">Get the latest AI legal tech insights.</p>
+              <h4 className="text-white font-semibold mb-4">ابق على اطلاع</h4>
+              <p className="text-gray-400 mb-4">احصل على أحدث رؤى التكنولوجيا القانونية بالذكاء الاصطناعي.</p>
               <div className="flex">
                 <input
                   type="email"
-                  placeholder="Your email"
-                  className="px-4 py-2 bg-gray-800 text-white rounded-l-lg focus:outline-none flex-1"
+                  placeholder="بريدك الإلكتروني"
+                  className="px-4 py-2 bg-gray-800 text-white rounded-r-lg focus:outline-none flex-1"
                 />
-                <button className="bg-blue-900 px-4 py-2 rounded-r-lg hover:bg-blue-800 transition">
-                  Subscribe
+                <button className="bg-blue-900 px-4 py-2 rounded-l-lg hover:bg-blue-800 transition">
+                  اشترك
                 </button>
               </div>
             </div>
           </div>
           <div className="border-t border-gray-800 pt-8 text-center text-gray-400">
-            <p>&copy; 2025 Smart Lawyer AI. All rights reserved. | Privacy Policy | Terms of Service | GDPR Compliant</p>
+            <p>&copy; 2025 المحامي الذكي. جميع الحقوق محفوظة. | سياسة الخصوصية | شروط الخدمة | متوافق مع القانون العام لحماية البيانات</p>
           </div>
         </div>
       </footer>
@@ -1053,7 +1055,7 @@ const SmartLawyerApp = () => {
       {!chatOpen && (
         <button
           onClick={() => setChatOpen(true)}
-          className="fixed bottom-6 right-6 bg-gradient-to-r from-blue-600 to-blue-700 text-white p-4 rounded-full shadow-2xl hover:shadow-3xl transition-all hover:scale-110 z-50 animate-bounce"
+          className="fixed bottom-6 left-6 bg-gradient-to-r from-blue-600 to-blue-700 text-white p-4 rounded-full shadow-2xl hover:shadow-3xl transition-all hover:scale-110 z-50 animate-bounce"
         >
           <MessageSquare size={28} />
         </button>
@@ -1061,19 +1063,19 @@ const SmartLawyerApp = () => {
 
       {/* AI Chatbot Interface */}
       {chatOpen && (
-        <div className="fixed bottom-6 right-6 w-96 h-[600px] bg-white rounded-2xl shadow-2xl z-50 flex flex-col overflow-hidden">
+        <div className="fixed bottom-6 left-6 w-96 h-[600px] bg-white rounded-2xl shadow-2xl z-50 flex flex-col overflow-hidden">
           {/* Chat Header */}
           <div className="bg-gradient-to-r from-blue-600 to-blue-700 text-white p-4 flex items-center justify-between">
             <div className="flex items-center">
-              <div className="bg-white/20 p-2 rounded-full mr-3">
+              <div className="bg-white/20 p-2 rounded-full ml-3">
                 <Brain className="w-6 h-6" />
               </div>
               <div>
-                <h3 className="font-bold">AI Legal Assistant</h3>
-                <p className="text-xs text-blue-100">Powered by Advanced NLP</p>
+                <h3 className="font-bold">المساعد القانوني الذكي</h3>
+                <p className="text-xs text-blue-100">مدعوم بمعالجة اللغة الطبيعية المتقدمة</p>
               </div>
             </div>
-            <div className="flex items-center space-x-2">
+            <div className="flex items-center space-x-2 space-x-reverse">
               <button className="hover:bg-white/10 p-2 rounded-full transition">
                 <Settings size={20} />
               </button>
@@ -1084,15 +1086,15 @@ const SmartLawyerApp = () => {
           </div>
 
           {/* Tab Navigation */}
-          <div className="bg-gray-50 px-4 py-2 flex space-x-2 border-b">
+          <div className="bg-gray-50 px-4 py-2 flex space-x-2 space-x-reverse border-b">
             <button
               onClick={() => setActiveTab('chat')}
               className={`px-4 py-2 rounded-lg text-sm font-medium transition ${
                 activeTab === 'chat' ? 'bg-blue-600 text-white' : 'bg-white text-gray-600 hover:bg-gray-100'
               }`}
             >
-              <MessageSquare className="w-4 h-4 inline mr-1" />
-              Chat
+              <MessageSquare className="w-4 h-4 inline ml-1" />
+              محادثة
             </button>
             <button
               onClick={() => setActiveTab('documents')}
@@ -1100,8 +1102,8 @@ const SmartLawyerApp = () => {
                 activeTab === 'documents' ? 'bg-blue-600 text-white' : 'bg-white text-gray-600 hover:bg-gray-100'
               }`}
             >
-              <FileText className="w-4 h-4 inline mr-1" />
-              Docs
+              <FileText className="w-4 h-4 inline ml-1" />
+              مستندات
             </button>
             <button
               onClick={() => setActiveTab('analytics')}
@@ -1109,8 +1111,8 @@ const SmartLawyerApp = () => {
                 activeTab === 'analytics' ? 'bg-blue-600 text-white' : 'bg-white text-gray-600 hover:bg-gray-100'
               }`}
             >
-              <BarChart3 className="w-4 h-4 inline mr-1" />
-              Stats
+              <BarChart3 className="w-4 h-4 inline ml-1" />
+              إحصائيات
             </button>
           </div>
 
@@ -1120,7 +1122,7 @@ const SmartLawyerApp = () => {
               {/* Messages Area */}
               <div className="flex-1 overflow-y-auto p-4 space-y-4 bg-gray-50">
                 {messages.map((message) => (
-                  <div key={message.id} className={`flex ${message.sender === 'user' ? 'justify-end' : 'justify-start'}`}>
+                  <div key={message.id} className={`flex ${message.sender === 'user' ? 'justify-start' : 'justify-end'}`}>
                     <div className={`max-w-[80%] rounded-lg p-3 ${
                       message.sender === 'user' 
                         ? 'bg-blue-600 text-white' 
@@ -1128,21 +1130,21 @@ const SmartLawyerApp = () => {
                     }`}>
                       {message.sender === 'bot' && (
                         <div className="flex items-center mb-2">
-                          <Brain className="w-4 h-4 mr-2 text-blue-600" />
-                          <span className="text-xs font-semibold text-gray-600">AI Assistant</span>
+                          <Brain className="w-4 h-4 ml-2 text-blue-600" />
+                          <span className="text-xs font-semibold text-gray-600">المساعد الذكي</span>
                         </div>
                       )}
                       <p className="text-sm whitespace-pre-line">{message.text}</p>
                       <p className="text-xs opacity-70 mt-1">
-                        {message.timestamp.toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'})}
+                        {message.timestamp.toLocaleTimeString('ar-SA', {hour: '2-digit', minute:'2-digit'})}
                       </p>
                     </div>
                   </div>
                 ))}
                 {isTyping && (
-                  <div className="flex justify-start">
+                  <div className="flex justify-end">
                     <div className="bg-white shadow-md rounded-lg p-3">
-                      <div className="flex space-x-2">
+                      <div className="flex space-x-2 space-x-reverse">
                         <div className="w-2 h-2 bg-blue-600 rounded-full animate-bounce"></div>
                         <div className="w-2 h-2 bg-blue-600 rounded-full animate-bounce" style={{animationDelay: '0.2s'}}></div>
                         <div className="w-2 h-2 bg-blue-600 rounded-full animate-bounce" style={{animationDelay: '0.4s'}}></div>
@@ -1155,7 +1157,7 @@ const SmartLawyerApp = () => {
 
               {/* Input Area */}
               <div className="p-4 bg-white border-t">
-                <div className="flex items-center space-x-2">
+                <div className="flex items-center space-x-2 space-x-reverse">
                   <label className="cursor-pointer hover:bg-gray-100 p-2 rounded-lg transition">
                     <Upload size={20} className="text-gray-600" />
                     <input type="file" className="hidden" onChange={handleFileUpload} multiple accept=".pdf,.docx,.doc" />
@@ -1171,7 +1173,7 @@ const SmartLawyerApp = () => {
                     value={inputMessage}
                     onChange={(e) => setInputMessage(e.target.value)}
                     onKeyPress={(e) => e.key === 'Enter' && handleSendMessage()}
-                    placeholder="Ask me anything legal..."
+                    placeholder="اسألني أي شيء قانوني..."
                     className="flex-1 px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
                   />
                   <button
@@ -1183,22 +1185,22 @@ const SmartLawyerApp = () => {
                 </div>
                 <div className="mt-2 flex flex-wrap gap-2">
                   <button 
-                    onClick={() => setInputMessage("Summarize my case document")}
+                    onClick={() => setInputMessage("لخص مستند القضية الخاص بي")}
                     className="text-xs bg-blue-50 text-blue-600 px-3 py-1 rounded-full hover:bg-blue-100 transition"
                   >
-                    Summarize Case
+                    تلخيص القضية
                   </button>
                   <button 
-                    onClick={() => setInputMessage("What is breach of contract penalty?")}
+                    onClick={() => setInputMessage("ما هي غرامة خرق العقد؟")}
                     className="text-xs bg-blue-50 text-blue-600 px-3 py-1 rounded-full hover:bg-blue-100 transition"
                   >
-                    Contract Law
+                    قانون العقود
                   </button>
                   <button 
-                    onClick={() => setInputMessage("Predict case outcome")}
+                    onClick={() => setInputMessage("توقع نتيجة القضية")}
                     className="text-xs bg-blue-50 text-blue-600 px-3 py-1 rounded-full hover:bg-blue-100 transition"
                   >
-                    Predict Outcome
+                    توقع النتيجة
                   </button>
                 </div>
               </div>
@@ -1212,33 +1214,33 @@ const SmartLawyerApp = () => {
                 <div className="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-3">
                   <Upload className="w-8 h-8 text-blue-600" />
                 </div>
-                <h3 className="font-bold text-gray-900 mb-2">Upload Legal Documents</h3>
-                <p className="text-sm text-gray-600 mb-4">AI will analyze and extract key information</p>
+                <h3 className="font-bold text-gray-900 mb-2">رفع المستندات القانونية</h3>
+                <p className="text-sm text-gray-600 mb-4">سيقوم الذكاء الاصطناعي بالتحليل واستخراج المعلومات الرئيسية</p>
                 <label className="bg-blue-600 text-white px-6 py-3 rounded-lg cursor-pointer hover:bg-blue-700 transition inline-block">
-                  <Upload className="w-4 h-4 inline mr-2" />
-                  Choose Files
+                  <Upload className="w-4 h-4 inline ml-2" />
+                  اختر الملفات
                   <input type="file" className="hidden" onChange={handleFileUpload} multiple accept=".pdf,.docx,.doc" />
                 </label>
               </div>
 
               {uploadedFiles.length > 0 && (
                 <div className="space-y-3">
-                  <h4 className="font-semibold text-gray-900 mb-3">Uploaded Documents</h4>
+                  <h4 className="font-semibold text-gray-900 mb-3">المستندات المرفوعة</h4>
                   {uploadedFiles.map((file) => (
                     <div key={file.id} className="bg-white p-4 rounded-lg shadow-md">
                       <div className="flex items-start justify-between">
                         <div className="flex-1">
                           <div className="flex items-center mb-2">
-                            <FileText className="w-5 h-5 text-blue-600 mr-2" />
+                            <FileText className="w-5 h-5 text-blue-600 ml-2" />
                             <h5 className="font-medium text-gray-900">{file.name}</h5>
                           </div>
                           <div className="text-xs text-gray-500 space-y-1">
-                            <p>Size: {file.size}</p>
-                            <p>Uploaded: {file.uploadDate}</p>
+                            <p>الحجم: {file.size}</p>
+                            <p>تاريخ الرفع: {file.uploadDate}</p>
                           </div>
                           <div className="mt-2">
                             <span className={`text-xs px-2 py-1 rounded-full ${
-                              file.status === 'Analyzed' ? 'bg-green-100 text-green-800' : 'bg-yellow-100 text-yellow-800'
+                              file.status === 'تم التحليل' ? 'bg-green-100 text-green-800' : 'bg-yellow-100 text-yellow-800'
                             }`}>
                               {file.status}
                             </span>
@@ -1260,13 +1262,13 @@ const SmartLawyerApp = () => {
             <div className="flex-1 overflow-y-auto p-4 bg-gray-50 space-y-4">
               <div className="bg-white p-4 rounded-lg shadow-md">
                 <h4 className="font-semibold text-gray-900 mb-3 flex items-center">
-                  <Activity className="w-5 h-5 mr-2 text-blue-600" />
-                  Your Statistics
+                  <Activity className="w-5 h-5 ml-2 text-blue-600" />
+                  إحصائياتك
                 </h4>
                 <div className="space-y-3">
                   <div>
                     <div className="flex justify-between text-sm mb-1">
-                      <span className="text-gray-600">Cases Analyzed</span>
+                      <span className="text-gray-600">القضايا المحللة</span>
                       <span className="font-semibold">{dashboardStats.summarizedCases}</span>
                     </div>
                     <div className="w-full bg-gray-200 rounded-full h-2">
@@ -1275,7 +1277,7 @@ const SmartLawyerApp = () => {
                   </div>
                   <div>
                     <div className="flex justify-between text-sm mb-1">
-                      <span className="text-gray-600">Success Rate</span>
+                      <span className="text-gray-600">معدل النجاح</span>
                       <span className="font-semibold">{dashboardStats.successRate}%</span>
                     </div>
                     <div className="w-full bg-gray-200 rounded-full h-2">
@@ -1284,7 +1286,7 @@ const SmartLawyerApp = () => {
                   </div>
                   <div>
                     <div className="flex justify-between text-sm mb-1">
-                      <span className="text-gray-600">AI Predictions</span>
+                      <span className="text-gray-600">توقعات الذكاء الاصطناعي</span>
                       <span className="font-semibold">156</span>
                     </div>
                     <div className="w-full bg-gray-200 rounded-full h-2">
@@ -1296,44 +1298,44 @@ const SmartLawyerApp = () => {
 
               <div className="bg-white p-4 rounded-lg shadow-md">
                 <h4 className="font-semibold text-gray-900 mb-3 flex items-center">
-                  <TrendingUp className="w-5 h-5 mr-2 text-green-600" />
-                  Recent Activity
+                  <TrendingUp className="w-5 h-5 ml-2 text-green-600" />
+                  النشاط الأخير
                 </h4>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start">
-                    <div className="bg-blue-100 p-2 rounded-lg mr-3">
+                    <div className="bg-blue-100 p-2 rounded-lg ml-3">
                       <FileCheck className="w-4 h-4 text-blue-600" />
                     </div>
                     <div>
-                      <p className="font-medium text-gray-900">Case Summarized</p>
-                      <p className="text-gray-500 text-xs">Commercial dispute - 5 min ago</p>
+                      <p className="font-medium text-gray-900">تم تلخيص القضية</p>
+                      <p className="text-gray-500 text-xs">نزاع تجاري - قبل 5 دقائق</p>
                     </div>
                   </div>
                   <div className="flex items-start">
-                    <div className="bg-green-100 p-2 rounded-lg mr-3">
+                    <div className="bg-green-100 p-2 rounded-lg ml-3">
                       <Brain className="w-4 h-4 text-green-600" />
                     </div>
                     <div>
-                      <p className="font-medium text-gray-900">AI Prediction Complete</p>
-                      <p className="text-gray-500 text-xs">76% success probability - 1 hour ago</p>
+                      <p className="font-medium text-gray-900">اكتمل توقع الذكاء الاصطناعي</p>
+                      <p className="text-gray-500 text-xs">احتمالية نجاح 76% - قبل ساعة</p>
                     </div>
                   </div>
                   <div className="flex items-start">
-                    <div className="bg-purple-100 p-2 rounded-lg mr-3">
+                    <div className="bg-purple-100 p-2 rounded-lg ml-3">
                       <FileText className="w-4 h-4 text-purple-600" />
                     </div>
                     <div>
-                      <p className="font-medium text-gray-900">Memo Generated</p>
-                      <p className="text-gray-500 text-xs">Appeal memo draft - 3 hours ago</p>
+                      <p className="font-medium text-gray-900">تم إنشاء مذكرة</p>
+                      <p className="text-gray-500 text-xs">مسودة مذكرة استئناف - قبل 3 ساعات</p>
                     </div>
                   </div>
                 </div>
               </div>
 
               <div className="bg-gradient-to-br from-blue-600 to-blue-700 p-4 rounded-lg text-white">
-                <h4 className="font-semibold mb-2">Pro Tip</h4>
+                <h4 className="font-semibold mb-2">نصيحة احترافية</h4>
                 <p className="text-sm text-blue-100">
-                  Upload multiple similar cases to improve AI prediction accuracy by up to 15%!
+                  قم برفع عدة قضايا مماثلة لتحسين دقة توقع الذكاء الاصطناعي بنسبة تصل إلى 15%!
                 </p>
               </div>
             </div>
