@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Smart-Lawyer/static/css/main.945d9621.css",
+    "main.js": "/Smart-Lawyer/static/js/main.305059b6.js",
+    "static/js/453.b74962f9.chunk.js": "/Smart-Lawyer/static/js/453.b74962f9.chunk.js",
+    "index.html": "/Smart-Lawyer/index.html",
+    "main.945d9621.css.map": "/Smart-Lawyer/static/css/main.945d9621.css.map",
+    "main.305059b6.js.map": "/Smart-Lawyer/static/js/main.305059b6.js.map",
+    "453.b74962f9.chunk.js.map": "/Smart-Lawyer/static/js/453.b74962f9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.945d9621.css",
+    "static/js/main.305059b6.js"
+  ]
+}
